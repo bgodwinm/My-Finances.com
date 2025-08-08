@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Finances.com</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      
+        /* Basic styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            padding: 2rem;
+            background: #f4f4f4;
+        }
+
+        /* Slideshow styles */
+        .slideshow {
+            position: relative;
+            max-width: 800px;
+            margin: 20px auto;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .slideshow img {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .slideshow img.active {
+            opacity: 1;
+        }
+
+        /* Why choose us section */
+        .why-choose-us {
+            padding: 2rem;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        footer a {
+            color: lightblue;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="banner">
+        <h1>My Finances.com</h1>
+        <p>Your guide to smarter money choices</p>
+    </div>
+
+    <div class="slideshow">
+        <img src="wealth.jfif" class="moving-image active" alt="Wealth Image 1">
+        <img src="wealth2.png" class="moving-image" alt="Wealth Image 2">
+    </div>
+
+    <section class="why-choose-us">
+        <h2>Why Choose Us</h2>
+        <ul>
+            <li>Simple jargon-free learning</li>
+            <li>Personalized solutions</li>
+            <li>Accessible anytime, anywhere</li>
+        </ul>
+    </section>
+
+    <footer>
+        <a href="My Finances.com Newsletter.pdf">Our Newsletter</a>
+        <a href="My Finances.com Magazine.pdf">Our Magazine</a>
+        <a href="My Finances.com Brochure.pdf">Our Brochure</a>
+        <a href="My Finances.com Flyer.png">Our Flyer</a>
+        <a href="My finances.com Logo.png">Our Logo</a>
+        <a href="https://x.com/@GodwinMerce" target="_blank">X/Twitter</a>
+        <a href="https://youtube.com/@godwinmerce3220" target="_blank">Youtube</a>
+        <a href="https://facebook.com/bwambale.godwin.merce" target="_blank">Facebook</a>
+        <p>&copy; Copyright reserved by My Finances.com 2025</p>
+    </footer>
+
+    <script>
+        const images = document.querySelectorAll('.slideshow .moving-image');
+        let currentIndex = 0;
+
+        function showNextImage() {
+            images[currentIndex].classList.remove('active');
+            currentIndex = (currentIndex + 1) % images.length;
+            images[currentIndex].classList.add('active');
+        }
+
+        setInterval(showNextImage, 5000); // 5 seconds
+    </script>
+</body>
+</html>
